@@ -1,0 +1,6 @@
+services:
+  vector-db:
+    image: qdrant/qdrant:v1.20.0
+    container_name: qdrant-v120
+    ports:
+      - 6333:6333
